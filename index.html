@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // Problem 1: Reverse a String
+      // ==========================
+      function reverseString(str) {
+        let arr = str.split("");
+        let rev = arr.reverse();
+        let result = rev.join("");
+        return result;
+      }
+      //  console.log(reverseString("hello"))
+
+      // Problem 2: Count Vowels in a String
+      // ==========================
+
+      function countVowels(str) {
+        let count = 0;
+        let arr = str.toLowerCase().split("");
+
+        for (let i = 0; i < arr.length; i++) {
+          if (
+            arr[i] === "a" ||
+            arr[i] === "e" ||
+            arr[i] === "i" ||
+            arr[i] === "o" ||
+            arr[i] === "u"
+          ) {
+            count++;
+          }
+        }
+        return count;
+      }
+
+      //  console.log(countVowels("programing"));
+
+      // Problem 3: Check for Palindrome
+      // ==========================
+
+      function isPalindrome(str) {
+        let arr = str.toLowerCase().split("");
+        let rev = arr.reverse().join("");
+
+        if (rev === str.toLowerCase()) {
+          return true;
+        } else {
+          return false;
+        }
+      }
+      // console.log(isPalindrome("madam"));
+
+      // Problem 4: Find the Maximum Number
+      // ==========================
+
+      function findMax(arr) {
+        let max = arr[0];
+        for (let i = 0; i < arr.length; i++) {
+          if (arr[i] > max) {
+            max = arr[i];
+          }
+        }
+        return max;
+      }
+
+      // console.log(findMax([5, 1, 9, 3]));
+
+      // Problem 5: Remove Duplicates from an Array
+      // =====================
+      function removeDuplicate(arr) {
+        let result = [];
+
+        for (let i = 0; i < arr.length; i++) {
+          let found = false;
+
+          for (let j = 0; j < result.length; j++) {
+            if (arr[i] === result[j]) {
+              found = true;
+            }
+          }
+
+          if (found === false) {
+            result.push(arr[i]);
+          }
+        }
+
+        return result;
+      }
+
+      // console.log(removeDuplicate([1, 2, 2, 3, 4, 4]));
+
+      //  Problem 6: Sum of All Numbers in an Array
+      // ============================
+
+      function sumArray(arr) {
+        let sum = 0;
+
+        for (let i = 0; i < arr.length; i++) {
+          sum = sum + arr[i];
+        }
+        return sum;
+      }
+
+      // console.log(sumArray([1, 2, 3, 4]));
+
+      // Problem 7: Find Even Numbers in an Array
+      function findEvenNumbers(array) {
+        let evenNumbers = [];
+
+        for (let index = 0; index < array.length; index++) {
+          if (array[index] % 2 === 0) {
+            evenNumbers.push(array[index]);
+          }
+        }
+
+        return evenNumbers;
+      }
+
+      // console.log(findEvenNumbers([1, 2, 3, 4, 5, 6]));
+
+      // Problem 8: Capitalize First Letter of Each Word
+      //=================================
+      function capitalizeFirstLetter(sentence) {
+        let words = sentence.split(" ");
+
+        for (let i = 0; i < words.length; i++) {
+          words[i] = words[i][0].toUpperCase() + words[i].slice(1);
+        }
+
+        return words.join(" ");
+      }
+
+      // console.log(capitalizeFirstLetter("hello world"));
+      // Output: "Hello World"
+
+      // Problem 9: Find Factorial of a Number
+      //=====================================
+      function factorial(number) {
+        let result = 1;
+
+        for (let current = 1; current <= number; current++) {
+          result = result * current;
+        }
+
+        return result;
+      }
+
+      // console.log(factorial(5));
+      // Output: 120
+
+      // Problem 10: PingPong Challenge
+      function pingPong() {
+        for (let number = 1; number <= 20; number++) {
+          if (number % 3 === 0 && number % 5 === 0) {
+            console.log("PingPong");
+          } else if (number % 3 === 0) {
+            console.log("Ping");
+          } else if (number % 5 === 0) {
+            console.log("Pong");
+          } else {
+            console.log(number);
+          }
+        }
+      }
+
+      // pingPong();
+    </script>
+  </body>
+</html>
